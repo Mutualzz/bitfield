@@ -25,8 +25,6 @@ export const userFlags = {
   Creator: 1n << 44n,
   // 44–59 reserved for cosmetic
 
-  // Verification
-  AgeConfirmed18Plus: 1n << 60n,
   // 60–63 reserved for future verification/compliance
 } as const satisfies Record<string, bigint>;
 
@@ -44,7 +42,6 @@ export const staffToggleableUserFlags = [
   "CommunityHelper",
   "Artist",
   "Creator",
-  "AgeConfirmed18Plus",
 ] as const satisfies readonly UserFlag[];
 
 export type StaffToggleableUserFlag = (typeof staffToggleableUserFlags)[number];

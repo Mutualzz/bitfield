@@ -56,6 +56,11 @@ export const permissionFlags = {
 
     ManageEvents: 1n << 48n,
     CreateEvents: 1n << 49n,
+
+    ManageMinecraftBridge: 1n << 50n,
+    KickMinecraftPlayers: 1n << 51n,
+    BanMinecraftPlayers: 1n << 52n,
+    ManageMinecraftInventories: 1n << 53n,
 } as const satisfies Record<string, bigint>;
 
 export type PermissionFlag = keyof typeof permissionFlags;
