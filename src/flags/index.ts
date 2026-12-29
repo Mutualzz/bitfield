@@ -8,3 +8,4 @@ export * from "./expressions";
 export * from "./message";
 export * from "./readState";
 export * from "./systemChannel";
+export * from "./applicationBot";

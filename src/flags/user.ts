@@ -7,7 +7,8 @@ export const userFlags = {
   Deleted: 1n << 4n,
   Founder: 1n << 5n,
   Tester: 1n << 6n,
-  // 7–15 reserved for future identities
+  Bot: 1n << 7n,
+  // 8–15 reserved for future identities
 
   // For moderation
   // 16–29 reserved for moderation
